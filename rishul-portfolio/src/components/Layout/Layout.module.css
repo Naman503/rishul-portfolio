@@ -1,0 +1,15 @@
+.layout {
+  min-height: 100vh;
+  background: var(--bg-primary);
+}
+
+.main {
+  padding-top: 80px;
+}
+
+@media (max-width: 768px) {
+  .main {
+    padding-top: 70px;
+  }
+}
+

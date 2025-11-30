@@ -1,0 +1,115 @@
+.skills {
+  padding: var(--spacing-2xl) 0;
+  min-height: 100vh;
+  background: var(--bg-primary);
+  position: relative;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 var(--spacing-md);
+}
+
+.sectionTitle {
+  text-align: center;
+  margin-bottom: var(--spacing-xl);
+  font-size: var(--font-4xl);
+  background: var(--gradient-primary);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  font-weight: 800;
+}
+
+.skillsContainer {
+  display: flex;
+  justify-content: center;
+}
+
+.skillsCard {
+  background: var(--bg-card);
+  border-radius: var(--radius-xl);
+  padding: var(--spacing-xl);
+  border: 2px solid rgba(59, 130, 246, 0.3);
+  box-shadow: var(--shadow-lg);
+  width: 100%;
+  max-width: 1000px;
+  position: relative;
+  overflow: hidden;
+}
+
+.skillsCard::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 5px;
+  background: var(--gradient-primary);
+}
+
+.skillsGrid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--spacing-md);
+  justify-content: center;
+  align-items: center;
+}
+
+.skillBadge {
+  padding: var(--spacing-sm) var(--spacing-lg);
+  background: rgba(59, 130, 246, 0.1);
+  border: 2px solid rgba(59, 130, 246, 0.3);
+  border-radius: var(--radius-lg);
+  color: var(--text-primary);
+  font-size: var(--font-base);
+  font-weight: 600;
+  cursor: pointer;
+  transition: box-shadow var(--transition-base);
+  position: relative;
+  overflow: hidden;
+  opacity: 1;
+  visibility: visible;
+  display: inline-block;
+}
+
+.skillBadge::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: -100%;
+  width: 100%;
+  height: 100%;
+  background: var(--gradient-primary);
+  transition: left var(--transition-base);
+  z-index: -1;
+}
+
+.skillBadge:hover::before {
+  left: 0;
+}
+
+.skillBadge:hover {
+  color: var(--text-primary);
+  border-color: var(--primary-blue);
+  box-shadow: var(--shadow-md);
+}
+
+@media (max-width: 768px) {
+  .skills {
+    padding: var(--spacing-xl) 0;
+  }
+
+  .sectionTitle {
+    font-size: var(--font-3xl);
+  }
+
+  .skillsCard {
+    padding: var(--spacing-md);
+  }
+
+  .skillsGrid {
+    gap: var(--spacing-sm);
+  }
+}
